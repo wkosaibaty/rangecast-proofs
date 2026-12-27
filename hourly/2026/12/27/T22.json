@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "hourly",
+  "period": "2026-12-27T22:00:00Z",
+  "leaves": 60,
+  "root": "d8e165dde343df2927f0554024f3938e3658b001c56b8c685f835978f05b883d",
+  "first_issued_at": "2026-12-27T22:00:00Z",
+  "last_issued_at": "2026-12-27T22:00:00Z"
+}
